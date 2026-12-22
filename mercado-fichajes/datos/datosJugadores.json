@@ -1,0 +1,37 @@
+[
+  {
+    "dorsal": 10,
+    "nombre": "Kylian Mbappe",
+    "posicion": "Delantero",
+    "clubActual": "Real Madrid",
+    "valorMercado": 180.0
+  },
+  {
+    "dorsal": 7,
+    "nombre": "Vinicius Jr",
+    "posicion": "Extremo",
+    "clubActual": "Real Madrid",
+    "valorMercado": 200.0
+  },
+  {
+    "dorsal": 9,
+    "nombre": "Erling Haaland",
+    "posicion": "Delantero",
+    "clubActual": "Manchester City",
+    "valorMercado": 200.0
+  },
+  {
+    "dorsal": 5,
+    "nombre": "Jude Bellingham",
+    "posicion": "Mediocampista",
+    "clubActual": "Real Madrid",
+    "valorMercado": 180.0
+  },
+  {
+    "dorsal": 19,
+    "nombre": "Lamine Yamal",
+    "posicion": "Extremo",
+    "clubActual": "FC Barcelona",
+    "valorMercado": 150.0
+  }
+]

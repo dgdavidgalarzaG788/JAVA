@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Real Madrid",
+    "pais": "Espana",
+    "liga": "LaLiga",
+    "presupuestoFichajes": 350.0
+  },
+  {
+    "id": 2,
+    "nombre": "Manchester City",
+    "pais": "Inglaterra",
+    "liga": "Premier League",
+    "presupuestoFichajes": 280.0
+  },
+  {
+    "id": 3,
+    "nombre": "FC Barcelona",
+    "pais": "Espana",
+    "liga": "LaLiga",
+    "presupuestoFichajes": 160.0
+  },
+  {
+    "id": 4,
+    "nombre": "Arsenal",
+    "pais": "Inglaterra",
+    "liga": "Premier League",
+    "presupuestoFichajes": 210.0
+  }
+]

@@ -1,0 +1,5 @@
+10;Kylian Mbappe;Delantero;Real Madrid;180.0
+7;Vinicius Jr;Extremo;Real Madrid;200.0
+9;Erling Haaland;Delantero;Manchester City;200.0
+5;Jude Bellingham;Mediocampista;Real Madrid;180.0
+19;Lamine Yamal;Extremo;FC Barcelona;150.0

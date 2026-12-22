@@ -1,0 +1,24 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: mysql-fichajes
+    restart: always
+    environment:
+      MYSQL_DATABASE: mercado_fichajes
+      MYSQL_USER: david
+      MYSQL_PASSWORD: fichajes2026
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3308:3306"
+    volumes:
+      - mysql_fichajes_data:/var/lib/mysql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  app:
+    build: ../..
+    container_name: app-mercado-fichajes
+    depends_on:
+      - db
+
+volumes:
+  mysql_fichajes_data:

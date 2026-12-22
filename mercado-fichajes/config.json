@@ -1,0 +1,11 @@
+{
+  "origenDatos": "JSON",
+  "salida": "VENTANA",
+  "rutaJugadoresTxt": "datos/datosJugadores.txt",
+  "rutaJugadoresJson": "datos/datosJugadores.json",
+  "rutaClubesTxt": "datos/datosClubes.txt",
+  "rutaClubesJson": "datos/datosClubes.json",
+  "dbUrl": "jdbc:mysql://localhost:3308/mercado_fichajes",
+  "dbUsuario": "david",
+  "dbClave": "fichajes2026"
+}

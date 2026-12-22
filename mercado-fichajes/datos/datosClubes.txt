@@ -1,0 +1,4 @@
+1;Real Madrid;Espana;LaLiga;350.0
+2;Manchester City;Inglaterra;Premier League;280.0
+3;FC Barcelona;Espana;LaLiga;160.0
+4;Arsenal;Inglaterra;Premier League;210.0
